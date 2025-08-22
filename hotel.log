@@ -1,0 +1,48 @@
+2025-06-15T20:42:46.301645100 - Room 2 booked by Muizz, Age: 19, Type: Suite
+2025-06-15T20:45:07.161660300 - Restaurant order: Coffee x2 = Rs 300.0
+2025-06-15T20:45:10.487673100 - Restaurant bill processed: Rs 330.0
+2025-06-15T21:00:14.386079400 - Restaurant bill processed: Rs 0.0
+2025-06-15T23:50:57.693730800 - Room 1 booked by Ali, Age: 25, Type: Suite
+2025-06-15T23:51:10.039820 - Room 2 booked by Ahmed, Age: 29, Type: Suite
+2025-06-15T23:51:54.369575500 - Booking cancelled for room 1 (Suite)
+2025-06-15T23:52:23.570531300 - Booking edited for room 2 (Suite)
+2025-06-16T00:06:53.657914200 - Room 1 booked by Muizz, Age: 27, Type: Suite
+2025-06-16T00:16:19.590610 - Room 2 booked by Sajad, Age: 35, Type: Single Bed
+2025-06-16T00:17:08.856621100 - Booking edited for room 2 (Single Bed)
+2025-06-16T00:27:05.217756 - Room 4 booked by Qadir, Age: 45, Type: Suite
+2025-06-16T00:27:17.707736500 - Restaurant bill processed: Rs 0.0
+2025-06-16T00:55:25.175042200 - Restaurant order: Pizza x2 = Rs 2000.0
+2025-06-16T00:55:27.556804600 - Restaurant bill processed: Rs 2200.0
+2025-06-16T00:56:20.672348400 - Restaurant order: Burger x4 = Rs 1200.0
+2025-06-16T00:56:23.284160800 - Restaurant bill processed: Rs 1320.0
+2025-06-16T00:57:51.757700800 - Restaurant order: Juice x7 = Rs 1400.0
+2025-06-16T00:57:53.651703900 - Restaurant bill processed: Rs 1540.0
+2025-06-16T01:23:05.162687700 - Restaurant order: Pizza x1 = Rs 1000.0
+2025-06-16T01:23:07.645980400 - Restaurant bill processed: Rs 1100.0
+2025-06-16T01:28:28.621445800 - Restaurant order: Pizza x1 = Rs 1000.0
+2025-06-16T01:28:30.038540400 - Restaurant bill processed: Rs 1100.0
+2025-06-16T01:34:31.209068400 - Restaurant order: Pizza x1 = Rs 1000.0
+2025-06-16T01:34:33.237618300 - Restaurant bill processed: Rs 1100.0
+2025-06-16T08:14:31.093632400 - Room 1 booked by Muizz, Age: 29, Type: Suite
+2025-06-16T08:15:54.150008800 - Booking cancelled for room 2 ()
+2025-06-16T08:16:01.143957 - Booking cancelled for room 4 ()
+2025-06-16T08:20:03.441721200 - Restaurant order: Pizza x2 = Rs 2000.0
+2025-06-16T08:20:05.873886400 - Restaurant bill processed: Rs 2200.0
+2025-06-16T09:57:01.927101100 - Room 5 booked by Ali, Age: 36, Type: Single Bed
+2025-06-16T09:57:58.322073 - Booking cancelled for room 5 (Single Bed)
+2025-06-16T09:59:29.806421800 - Booking cancelled for room 1 ()
+2025-06-16T09:59:49.813196100 - Room 1 booked by Abdul, Age: 39, Type: Suite
+2025-06-16T10:00:28.927252600 - Room 2 booked by Daud, Age: 20, Type: Single Bed
+2025-06-16T10:00:54.058370400 - Booking edited for room 1 (Suite)
+2025-06-16T10:16:50.854743700 - Restaurant order: Biryani x1 = Rs 350.0
+2025-06-16T10:16:59.491812200 - Restaurant order: Juice x1 = Rs 200.0
+2025-06-16T10:17:05.154081 - Restaurant bill processed: Rs 605.0
+2025-06-16T21:47:58.868836200 - Restaurant order: Chai x1 = Rs 80.0
+2025-06-16T21:48:11.437997300 - Restaurant order: Sandwich x2 = Rs 400.0
+2025-06-16T21:48:12.896870300 - Restaurant bill processed: Rs 528.0
+2025-06-17T13:01:27.854163300 - Room 6 booked by Amna, Age: 34, Type: Double Bed
+2025-06-17T13:02:08.010468200 - Room 10 booked by Sara, Age: 56, Type: Suite
+2025-06-17T13:02:39.181254500 - Restaurant order: Chicken Karahi x1 = Rs 1200.0
+2025-06-17T13:02:42.828584 - Restaurant bill processed: Rs 1320.0
+2025-06-17T13:03:48.314208200 - Booking cancelled for room 10 (Suite)
+2025-06-17T13:04:30.721966100 - Booking edited for room 6 (Double Bed)

@@ -1,0 +1,3 @@
+Room 1 () booked by Sajid, Age: 25
+Room 2 () booked by Daud, Age: 20
+Room 6 (Double Bed) booked by REENA, Age: 45
